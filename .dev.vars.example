@@ -1,0 +1,5 @@
+PAYSTACK_SECRET_KEY=sk_test_replace_me
+ADMIN_PASSWORD=choose-a-long-password
+# Optional email alerts
+# RESEND_API_KEY=
+# ORDER_EMAIL=
